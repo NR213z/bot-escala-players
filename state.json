@@ -10,17 +10,10 @@
     {
       "anio": 2026,
       "mes": 11,
-      "dia": 28,
-      "categoria": "EJ",
-      "recordado_manana": true,
-      "recordado_hoy": true
-    },
-    {
-      "anio": 2026,
-      "mes": 11,
       "dia": 29,
       "categoria": "LSA",
-      "recordado_manana": true
+      "recordado_manana": true,
+      "recordado_hoy": true
     },
     {
       "anio": 2026,
