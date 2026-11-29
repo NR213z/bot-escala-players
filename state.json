@@ -929,6 +929,14 @@
     {
       "role": "assistant",
       "content": "¡Jaja, Camila! 😂 Somos los que te mandamos los recordatorios. ¡Nosotros también nos acordamos de vos!"
+    },
+    {
+      "role": "user",
+      "content": "Jefferson: Player, no le diste la bienvenida a Christian, saludalo!"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Hola, Christian! 👋 Bienvenido al equipo. ¡Espero que estés listo para la cobertura!"
     }
   ],
   "pendiente_nombres": null
