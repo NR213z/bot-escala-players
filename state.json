@@ -937,6 +937,14 @@
     {
       "role": "assistant",
       "content": "¡Buen día, Jefferson! 🌞 Listos para lo que venga. ¿Cómo andás?"
+    },
+    {
+      "role": "user",
+      "content": "Manuel: "
+    },
+    {
+      "role": "assistant",
+      "content": "¡Hola, Manuel! 😊 ¿Cómo estás?"
     }
   ],
   "pendiente_nombres": null
