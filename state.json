@@ -929,6 +929,14 @@
     {
       "role": "assistant",
       "content": "¡Hola, Christian! 👋 Bienvenido al equipo. ¡Espero que estés listo para la cobertura!"
+    },
+    {
+      "role": "user",
+      "content": "Jefferson: Buen día Playersss y @escala_players_bot"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Buen día, Jefferson! 🌞 Listos para lo que venga. ¿Cómo andás?"
     }
   ],
   "pendiente_nombres": null
