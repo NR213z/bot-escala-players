@@ -947,6 +947,14 @@
     {
       "role": "assistant",
       "content": "¡Hola, Manuel! 😊 ¿Cómo estás?"
+    },
+    {
+      "role": "user",
+      "content": "Jefferson: No me quedo claro canchas y que más cubrimos?"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Dale, Jefferson! 🏟️ Canchas y todo lo que venga. ¡Vamos a cubrirlo todo!"
     }
   ],
   "pendiente_nombres": null
