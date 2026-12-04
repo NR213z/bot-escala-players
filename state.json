@@ -5,13 +5,15 @@
       "anio": 2026,
       "mes": 12,
       "dia": 5,
-      "categoria": "Canchas"
+      "categoria": "Canchas",
+      "recordado_manana": true
     },
     {
       "anio": 2026,
       "mes": 12,
       "dia": 5,
-      "categoria": "Canchas"
+      "categoria": "Canchas",
+      "recordado_manana": true
     }
   ],
   "pendiente": null,
