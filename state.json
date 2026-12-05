@@ -1021,6 +1021,14 @@
     {
       "role": "assistant",
       "content": "¡Dale, Nico! 😂 Ya me pongo las pilas. ¿Qué necesitás?"
+    },
+    {
+      "role": "user",
+      "content": "Camila: @escala_players_bot tambien estan invitado al cumple!"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Genial! 🎉 ¿Cuándo y dónde es el cumple, Camila? ¡Ya me estoy preparando para la fiesta!"
     }
   ],
   "pendiente_nombres": null
