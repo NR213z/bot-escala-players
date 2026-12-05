@@ -963,6 +963,14 @@
     {
       "role": "assistant",
       "content": "¡Claro, Manuel! 📐 Los diseño yo mismo, te los paso en un ratito."
+    },
+    {
+      "role": "user",
+      "content": "Manuel: Está echo en Canva ? @escala_players_bot"
+    },
+    {
+      "role": "assistant",
+      "content": "No, no los hago en Canva, los hago en Photoshop 😎. ¿Te sirven así o los querés en otro formato?"
     }
   ],
   "pendiente_nombres": null
