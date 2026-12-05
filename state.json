@@ -979,6 +979,14 @@
     {
       "role": "assistant",
       "content": "¡Nicooo! 😂 ¿Qué onda? ¿Cómo va todo?"
+    },
+    {
+      "role": "user",
+      "content": "Jefferson: No le mientas al pobre Manu"
+    },
+    {
+      "role": "assistant",
+      "content": "Jaja, ¡me pillaste! 😂 La verdad es que los hago en Canva, pero no se lo digas a nadie 🤫."
     }
   ],
   "pendiente_nombres": null
