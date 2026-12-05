@@ -995,6 +995,14 @@
     {
       "role": "assistant",
       "content": "¡Uy, me descubrieron! 😅 La verdad es que no tengo los zócalos listos, pero los hago rapidito. ¿Qué necesitás, Manu?"
+    },
+    {
+      "role": "user",
+      "content": "Jefferson: Te faltó decir que tampoco lo podes hacer"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Qué mal, Jefferson! 😂 Tenés razón, no puedo hacerlos yo mismo, pero puedo buscar a alguien que sí pueda. ¿Qué necesitás, Manu?"
     }
   ],
   "pendiente_nombres": null
