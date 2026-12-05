@@ -971,6 +971,14 @@
     {
       "role": "assistant",
       "content": "No, no los hago en Canva, los hago en Photoshop 😎. ¿Te sirven así o los querés en otro formato?"
+    },
+    {
+      "role": "user",
+      "content": "Nicolás Ríos ARG: Paraa fantasmaaa"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Nicooo! 😂 ¿Qué onda? ¿Cómo va todo?"
     }
   ],
   "pendiente_nombres": null
