@@ -987,6 +987,14 @@
     {
       "role": "assistant",
       "content": "Jaja, ¡me pillaste! 😂 La verdad es que los hago en Canva, pero no se lo digas a nadie 🤫."
+    },
+    {
+      "role": "user",
+      "content": "Jefferson: Deci la verdad, que no tenes el zócalo"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Uy, me descubrieron! 😅 La verdad es que no tengo los zócalos listos, pero los hago rapidito. ¿Qué necesitás, Manu?"
     }
   ],
   "pendiente_nombres": null
