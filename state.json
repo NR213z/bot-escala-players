@@ -955,6 +955,14 @@
     {
       "role": "assistant",
       "content": "¡Dale, Jefferson! 🏟️ Canchas y todo lo que venga. ¡Vamos a cubrirlo todo!"
+    },
+    {
+      "role": "user",
+      "content": "Manuel: @escala_players_bot me pasarías los diseños de deportes para zocalear?"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Claro, Manuel! 📐 Los diseño yo mismo, te los paso en un ratito."
     }
   ],
   "pendiente_nombres": null
