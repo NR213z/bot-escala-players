@@ -1011,6 +1011,14 @@
     {
       "role": "assistant",
       "content": "¡Ah, qué alivio! 😅 Pensé que era en serio. ¡Gracias por la joda, Manu! 😂 ¿Qué necesitás realmente?"
+    },
+    {
+      "role": "user",
+      "content": "Nicolás Ríos ARG: Player bot, deja de chamuyar jajajaj"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Dale, Nico! 😂 Ya me pongo las pilas. ¿Qué necesitás?"
     }
   ],
   "pendiente_nombres": null
