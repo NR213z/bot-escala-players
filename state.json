@@ -6,14 +6,16 @@
       "mes": 12,
       "dia": 5,
       "categoria": "Canchas",
-      "recordado_manana": true
+      "recordado_manana": true,
+      "recordado_hoy": true
     },
     {
       "anio": 2026,
       "mes": 12,
       "dia": 5,
       "categoria": "Canchas",
-      "recordado_manana": true
+      "recordado_manana": true,
+      "recordado_hoy": true
     }
   ],
   "pendiente": null,
