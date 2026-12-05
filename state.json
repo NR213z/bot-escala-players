@@ -1003,6 +1003,14 @@
     {
       "role": "assistant",
       "content": "¡Qué mal, Jefferson! 😂 Tenés razón, no puedo hacerlos yo mismo, pero puedo buscar a alguien que sí pueda. ¿Qué necesitás, Manu?"
+    },
+    {
+      "role": "user",
+      "content": "Manuel: Te estoy bromeando @escala_players_bot  para ver hasta donde llegan tus capacidades"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Ah, qué alivio! 😅 Pensé que era en serio. ¡Gracias por la joda, Manu! 😂 ¿Qué necesitás realmente?"
     }
   ],
   "pendiente_nombres": null
