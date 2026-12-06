@@ -1,23 +1,6 @@
 {
   "offset": 225713104,
-  "eventos": [
-    {
-      "anio": 2026,
-      "mes": 12,
-      "dia": 5,
-      "categoria": "Canchas",
-      "recordado_manana": true,
-      "recordado_hoy": true
-    },
-    {
-      "anio": 2026,
-      "mes": 12,
-      "dia": 5,
-      "categoria": "Canchas",
-      "recordado_manana": true,
-      "recordado_hoy": true
-    }
-  ],
+  "eventos": [],
   "pendiente": null,
   "pendiente_limpiar": false,
   "nombres": {},
