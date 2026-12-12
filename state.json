@@ -1,7 +1,37 @@
 {
   "offset": 225713104,
   "eventos": [],
-  "pendiente": null,
+  "pendiente": {
+    "mes_key": "2026-12",
+    "mes_nombre": "diciembre",
+    "eventos": [
+      {
+        "anio": 2026,
+        "mes": 12,
+        "dia": 12,
+        "categoria": "EJ"
+      },
+      {
+        "anio": 2026,
+        "mes": 12,
+        "dia": 19,
+        "categoria": "Canchas"
+      },
+      {
+        "anio": 2026,
+        "mes": 12,
+        "dia": 22,
+        "categoria": "A+"
+      },
+      {
+        "anio": 2027,
+        "mes": 1,
+        "dia": 2,
+        "categoria": "Canchas"
+      }
+    ],
+    "tipo": "nuevo"
+  },
   "pendiente_limpiar": false,
   "nombres": {},
   "memoria": [],
