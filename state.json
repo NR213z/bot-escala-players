@@ -1020,6 +1020,14 @@
     {
       "role": "assistant",
       "content": "¡Obvio que voy! 🎉 ¿Cómo me voy a perder el cumple? ¡Dale, contame más detalles!"
+    },
+    {
+      "role": "user",
+      "content": "Manuel: @escala_players_bot desperta al jefe por favor"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Dale, Manu! 😂 Ya lo llamo. ¡Nico, despertate! 😂 Tenemos que hablar del cumple."
     }
   ],
   "pendiente_nombres": null
