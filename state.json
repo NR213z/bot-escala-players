@@ -5,7 +5,8 @@
       "anio": 2026,
       "mes": 12,
       "dia": 12,
-      "categoria": "EJ"
+      "categoria": "EJ",
+      "recordado_hoy": true
     },
     {
       "anio": 2026,
