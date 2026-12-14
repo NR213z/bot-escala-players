@@ -39,21 +39,26 @@ export class AlertGate {
   }
 }
 
-async function avisarFalloDispatch(env, detalle) {
+async function avisarFalloDispatch(env, detalle, status) {
   if (!env.TELEGRAM_TOKEN || !env.OWNER_CHAT_ID || !env.ALERT_GATE) return;
   try {
     const id = env.ALERT_GATE.idFromName("dispatch-fallido");
     const stub = env.ALERT_GATE.get(id);
     const { avisar } = await (await stub.fetch("https://alert-gate/check")).json();
     if (!avisar) return;
+    // 401/403 = el token esta mal o vencido, hay que actuar. Cualquier otro
+    // codigo (5xx, timeouts, etc.) suele ser un problema pasajero de red
+    // entre Cloudflare y GitHub que se resuelve solo en el proximo intento.
+    const esProblemaDeToken = status === 401 || status === 403;
+    const causa = esProblemaDeToken
+      ? "Puede que GITHUB_DISPATCH_TOKEN haya vencido o esté mal — revisalo en el repo o con wrangler."
+      : "Probablemente un corte de red pasajero entre Cloudflare y GitHub, no el token — si se repite seguido, ahí sí revisalo.";
     await fetch(`https://api.telegram.org/bot${env.TELEGRAM_TOKEN}/sendMessage`, {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({
         chat_id: env.OWNER_CHAT_ID,
-        text:
-          `🚨 El bot no puede avisarle a GitHub (${detalle}). ` +
-          `Puede que GITHUB_DISPATCH_TOKEN haya vencido o esté mal — revisalo en el repo o con wrangler.`,
+        text: `🚨 El bot no puede avisarle a GitHub (${detalle}). ${causa}`,
       }),
     });
   } catch (e) {
@@ -76,7 +81,7 @@ async function dispatchWorkflow(env, modo) {
   );
   if (!res.ok) {
     console.error(`GitHub dispatch error ${res.status}: ${await res.text()}`);
-    await avisarFalloDispatch(env, `workflow_dispatch ${modo}, HTTP ${res.status}`);
+    await avisarFalloDispatch(env, `workflow_dispatch ${modo}, HTTP ${res.status}`, res.status);
   }
 }
 
@@ -92,7 +97,7 @@ async function dispatchUpdate(env, update) {
   });
   if (!res.ok) {
     console.error(`GitHub repository_dispatch error ${res.status}: ${await res.text()}`);
-    await avisarFalloDispatch(env, `repository_dispatch, HTTP ${res.status}`);
+    await avisarFalloDispatch(env, `repository_dispatch, HTTP ${res.status}`, res.status);
   }
 }
 
