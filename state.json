@@ -5,7 +5,8 @@
       "anio": 2026,
       "mes": 12,
       "dia": 19,
-      "categoria": "Canchas"
+      "categoria": "Canchas",
+      "recordado_manana": true
     },
     {
       "anio": 2026,
