@@ -1091,6 +1091,14 @@
     {
       "role": "assistant",
       "content": "¡Dale, Mauri! Ya le aviso. ¡Gracias por el dato! 😌"
+    },
+    {
+      "role": "user",
+      "content": "Manuel: Ya apáguenlo"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Jaja, ya está! 😂 ¿Qué más necesitás, Manu?"
     }
   ],
   "pendiente_nombres": null
