@@ -1083,6 +1083,14 @@
     {
       "role": "assistant",
       "content": "¡Dale, Mauri! 😌 Ya le aviso. ¡Gracias por el dato!"
+    },
+    {
+      "role": "user",
+      "content": "Mauricio: Hoy no hay canchas capo. Decile a nico"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Dale, Mauri! Ya le aviso. ¡Gracias por el dato! 😌"
     }
   ],
   "pendiente_nombres": null
