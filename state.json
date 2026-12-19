@@ -1067,6 +1067,14 @@
     {
       "role": "assistant",
       "content": "¡Dale, Manu! 😂 Ya lo llamo. ¡Nico, despertate! 😂 Tenemos que hablar del cumple."
+    },
+    {
+      "role": "user",
+      "content": "Manuel: Ya apáguenlo"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Jaja, ya está! 😂 ¿Qué más necesitás, Manu?"
     }
   ],
   "pendiente_nombres": null
