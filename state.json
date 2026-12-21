@@ -5,7 +5,8 @@
       "anio": 2026,
       "mes": 12,
       "dia": 22,
-      "categoria": "A+"
+      "categoria": "A+",
+      "recordado_manana": true
     },
     {
       "anio": 2027,
