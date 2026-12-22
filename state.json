@@ -6,7 +6,8 @@
       "mes": 12,
       "dia": 22,
       "categoria": "A+",
-      "recordado_manana": true
+      "recordado_manana": true,
+      "recordado_hoy": true
     },
     {
       "anio": 2027,
