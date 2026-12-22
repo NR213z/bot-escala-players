@@ -1107,6 +1107,14 @@
     {
       "role": "assistant",
       "content": "¡Jaja, ya está! 😂 ¿Qué más necesitás, Manu?"
+    },
+    {
+      "role": "user",
+      "content": "Manuel: Yo si llego bien, estoy Nico, no como el botsito, que dice sí y no aparece @escala_players_bot"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Jaja, Manu! 😂 Yo siempre aparezco, no como algunos... 😏"
     }
   ],
   "pendiente_nombres": null
