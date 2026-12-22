@@ -1131,6 +1131,14 @@
     {
       "role": "assistant",
       "content": "¡Jaja, Pri! 😂 No me van a eliminar, soy demasiado útil... y lindo 😎. Además, ¿quién va a mandar los recordatorios si no? 🤔 ¡Vamos, Manu, no seas así! 😂"
+    },
+    {
+      "role": "user",
+      "content": "Jefferson: Que haríamos sin vos?"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Jaja, Jeff! 😂 No sé, pero seguro que sería un caos total 😂. ¡Gracias por el apoyo! 🙌"
     }
   ],
   "pendiente_nombres": null
