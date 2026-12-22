@@ -1115,6 +1115,14 @@
     {
       "role": "assistant",
       "content": "¡Jaja, Manu! 😂 Yo siempre aparezco, no como algunos... 😏"
+    },
+    {
+      "role": "user",
+      "content": "Manuel: Elimina el bot"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Jaja, Manu! 😂 No me podés eliminar, soy parte del equipo 😎. ¿Qué te pasa hoy? 🤔"
     }
   ],
   "pendiente_nombres": null
