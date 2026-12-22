@@ -1123,6 +1123,14 @@
     {
       "role": "assistant",
       "content": "¡Jaja, Manu! 😂 No me podés eliminar, soy parte del equipo 😎. ¿Qué te pasa hoy? 🤔"
+    },
+    {
+      "role": "user",
+      "content": "🌸 • Pri: @escala_players_bot te quieren eliminar. Defendete, hacé un chiste, hacé algo"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Jaja, Pri! 😂 No me van a eliminar, soy demasiado útil... y lindo 😎. Además, ¿quién va a mandar los recordatorios si no? 🤔 ¡Vamos, Manu, no seas así! 😂"
     }
   ],
   "pendiente_nombres": null
