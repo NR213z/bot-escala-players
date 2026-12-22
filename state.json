@@ -474,6 +474,14 @@
     {
       "role": "assistant",
       "content": "Ah, dale, tenés razón, lo corrijo 😅\n\nRecordatorio: mañana es la cobertura de Players 📸🎙️ ¡No se olviden de nada! 😎 @nombre1 @nombre2 @nombre3"
+    },
+    {
+      "role": "user",
+      "content": "Player me pasarias escala para mañana?"
+    },
+    {
+      "role": "assistant",
+      "content": "No tengo los nombres para mañana, no puedo completar las @menciones 😅."
     }
   ],
   "historial_grupo": [
