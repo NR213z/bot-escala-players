@@ -45,10 +45,8 @@
     }
   ],
   "pendiente_accion": {
-    "tipo": "programar",
-    "fecha": "28/11",
-    "hora": "08:00",
-    "mensaje": "Recordatorio: mañana es la cobertura de Players 📸🎙️ ¡No se olviden de nada! 😎 @nombre1 @nombre2 @nombre3"
+    "tipo": "publicar",
+    "mensaje": "Recordatorio: mañana es la cobertura de Players 📸🎙️ ¡No se olviden de nada! 😎"
   },
   "historial_privado": [
     {
@@ -482,6 +480,14 @@
     {
       "role": "assistant",
       "content": "No tengo los nombres para mañana, no puedo completar las @menciones 😅."
+    },
+    {
+      "role": "user",
+      "content": "Mandame a ver"
+    },
+    {
+      "role": "assistant",
+      "content": "Dale, te mando el recordatorio sin las @menciones 👍\n\nRecordatorio: mañana es la cobertura de Players 📸🎙️ ¡No se olviden de nada! 😎"
     }
   ],
   "historial_grupo": [
