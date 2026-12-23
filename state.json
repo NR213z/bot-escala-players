@@ -1147,6 +1147,14 @@
     {
       "role": "assistant",
       "content": "¡Nico! 😂 ¿Qué onda? ¿Ya te pusiste al día con todo?"
+    },
+    {
+      "role": "user",
+      "content": "Nicolás Ríos ARG: Atr player bot"
+    },
+    {
+      "role": "assistant",
+      "content": "¡Dale, Nico! 😎 ¿Qué necesitás?"
     }
   ],
   "pendiente_nombres": null
